@@ -1,4 +1,4 @@
-# 🤖 Gemini AI Chatbot
+# 🤖 AstraChat
 
 A simple AI chatbot built using **Python**, **Streamlit**, **LangChain**, and **Google Gemini API**. Users can ask questions and receive AI-generated responses in real time. The chatbot maintains conversation history during the session and provides a clean, interactive chat interface.
 
